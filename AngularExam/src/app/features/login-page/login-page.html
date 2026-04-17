@@ -1,0 +1,20 @@
+<div class="container">
+    <div class="card">
+        <form 
+            action="get"
+            [formGroup]="loginForm"
+            (ngSubmit)="login()">
+
+            <div class="formsInput">
+                <h1>Sign In</h1>
+                <label for="">Username</label>
+                <input class="input" for="text" formControlName = "username">
+
+                <label for="">Password</label>
+                <input class="input" for="text" formControlName = "password">
+
+            </div>
+            <button class="button" type="submit">Login</button>
+        </form>
+    </div>
+</div>

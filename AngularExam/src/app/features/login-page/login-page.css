@@ -1,0 +1,58 @@
+.container{
+    width: 100vw;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #e0c8f7;
+}
+
+.card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40vw;
+    height: 80vh;
+
+    background-color: rgb(253, 252, 255);
+    border-radius: 18px;
+    
+}
+
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.formsInput{
+    display:  flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.button{
+    height: 24px;
+    width: 100px;
+    border-radius: 20px;
+
+    font-family: 'Lucida Sans';
+    font-weight: bold;
+    font-size: 16px;
+    color: rgb(231, 218, 243);
+    background-color:#3f2a52;
+    margin-left: 20px;
+
+}
+
+h1{
+    font-family: 'Lucida Sans';
+    color: #3f2a52;;
+    margin-left: 20px;
+}
