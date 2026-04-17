@@ -1,0 +1,10 @@
+.container{
+    width: 100vw;
+    height: calc(100vh - 10vh);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #e0c8f7;
+}

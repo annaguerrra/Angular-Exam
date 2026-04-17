@@ -1,0 +1,10 @@
+.box{
+    display: flex;
+
+    height: 26px;
+    width: 240px;
+
+    border-radius: 18px;
+    border-color: gray;
+    margin: 5px;
+}
