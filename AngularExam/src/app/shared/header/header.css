@@ -3,9 +3,9 @@
     justify-content: space-between;
     align-items: center;
 
-    width: 100vw;
+    width: 100% + 20rem);
     height: 10vh;
-
+    overflow: auto;
     background-color:#3f2a52;
 }
 

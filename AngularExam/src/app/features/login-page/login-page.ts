@@ -4,14 +4,17 @@ import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angula
 import { AuthApi } from '../../domain/auth-api';
 import { Router } from '@angular/router';
 import { LoginDto } from '../../domain/IUserInterface';
+import { Button } from "../../shared/button/button";
 
 @Component({
   selector: 'app-login-page',
-  imports: [Inputt, ReactiveFormsModule],
+  imports: [Inputt, ReactiveFormsModule, Button],
   templateUrl: './login-page.html',
   styleUrl: './login-page.css',
 })
 export class LoginPage {
+  protected isSubs: boolean = false;
+  protected title: string = "Login";
 
   constructor(
     private api: AuthApi,

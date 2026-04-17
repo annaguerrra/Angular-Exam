@@ -37,19 +37,6 @@ form{
     gap: 10px;
 }
 
-.button{
-    height: 24px;
-    width: 100px;
-    border-radius: 20px;
-
-    font-family: 'Lucida Sans';
-    font-weight: bold;
-    font-size: 16px;
-    color: rgb(231, 218, 243);
-    background-color:#3f2a52;
-    margin-left: 20px;
-
-}
 
 h1{
     font-family: 'Lucida Sans';

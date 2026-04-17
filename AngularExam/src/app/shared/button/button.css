@@ -1,0 +1,15 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 28px;
+    width: 125px;
+    border-radius: 20px;
+
+    font-family: 'Lucida Sans';
+    font-weight: bold;
+    font-size: 16px;
+    color: rgb(231, 218, 243);
+    background-color:#3f2a52;
+    margin-left: 20px;
+}

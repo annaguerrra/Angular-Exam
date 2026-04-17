@@ -6,6 +6,7 @@
             (ngSubmit)="login()">
 
             <div class="formsInput">
+                <!-- <app-input [value]="Username" (OnChange)="this.Username" (placeholder)=""></app-input> -->
                 <h1>Sign In</h1>
                 <label for="">Username</label>
                 <input class="input" for="text" formControlName = "username">
@@ -14,7 +15,7 @@
                 <input class="input" for="text" formControlName = "password">
 
             </div>
-            <button class="button" type="submit">Login</button>
+            <app-button class="button" (onClick)="loginForm" [Title]="title" type="submit"></app-button>
         </form>
     </div>
 </div>

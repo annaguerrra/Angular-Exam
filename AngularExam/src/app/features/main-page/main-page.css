@@ -1,6 +1,7 @@
 .container{
-    width: 100vw;
+    width: 100%;
     height: calc(100vh - 10vh);
+    overflow: auto;
 
     display: flex;
     justify-content: center;
@@ -8,3 +9,4 @@
 
     background-color: #e0c8f7;
 }
+

@@ -1,1 +1,29 @@
-<p>subscribe-page works!</p>
+<div class="container">
+    <div class="card">
+        <form 
+            action="get"
+            [formGroup]="subsForm"
+            (ngSubmit)="subs()">
+
+            <div class="formsInput">
+                <h1>Sign In</h1>
+                <label for="">Username</label>
+                <input class="input" for="text" formControlName = "username">
+
+                <label for="">Email</label>
+                <input class="input" for="text" formControlName = "email">
+
+                <label for="">Phone</label>
+                <input class="input" for="text" formControlName = "phone">
+
+                <label for="">Birthday</label>
+                <input class="input" for="text" formControlName = "birthday">
+
+                <label for="">Password</label>
+                <input class="input" for="text" formControlName = "password">
+
+            </div>
+            <app-button class="button" (onClick)="subsForm" [Title]="title" type="submit"></app-button>
+        </form>
+    </div>
+</div>
